@@ -411,7 +411,7 @@ export default function HomePage() {
                 <div className="mt-5 space-y-4">
                   <a href="tel:+36206180015" className="flex min-w-0 items-start gap-3 rounded-2xl p-2 transition hover:bg-[#f54d05]/[0.05]">
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#f54d05]/10 text-[#c94a19]">☎</span>
-                    <span className="min-w-0"><span className="block text-xs text-[#8b7c80]">Telefon</span><span className="mt-0.5 block break-words font-bold text-[#4A0404]">+36 20 618 0015</span></span>
+                    <span className="min-w-0"><span className="block text-xs text-[#8b7c80]">Fuják Csaba</span><span className="mt-0.5 block break-words font-bold text-[#4A0404]">+36 20 618 0015</span></span>
                   </a>
                   <a href="mailto:csabafujak@icloud.com" className="flex min-w-0 items-start gap-3 rounded-2xl p-2 transition hover:bg-[#f54d05]/[0.05]">
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#f54d05]/10 text-[#c94a19]">✉</span>
@@ -424,7 +424,7 @@ export default function HomePage() {
                 </div>
                 <div className="mt-5 border-t border-black/[0.07] pt-5">
                   <h4 className="text-sm font-bold text-[#251a1d]">Ügyfélszolgálat</h4>
-                  <p className="mt-2 text-sm leading-6 text-[#6d6265]">Hétfő–szombat: <strong className="text-[#4A0404]">8:00–18:00</strong><br />Vasárnap a telefonos ügyfélszolgálat szünetel, kérjük, keressen e-mailben.</p>
+                  <p className="mt-2 text-sm leading-6 text-[#6d6265]">Hétfő–Vasárnap: <strong className="text-[#4A0404]">8:00–20:00</strong><br />Vasárnap a telefonos ügyfélszolgálat szünetel, kérjük, keressen e-mailben.</p>
                   <p className="mt-3 text-xs leading-5 text-[#8b7c80]">Nyitvatartási időn kívüli szállítás megbeszélés alapján.</p>
                 </div>
               </div>

@@ -113,7 +113,7 @@ export default function Footer() {
               </div>
               <div className="flex items-start gap-3">
                 <span aria-hidden="true" className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-white/35" />
-                <span>Ügyfélszolgálat:<br />Hétfő - Szombat 8:00 - 18:00</span>
+                <span>Ügyfélszolgálat:<br />Hétfő - Vasárnap 8:00 - 20:00</span>
               </div>
             </div>
           </div>

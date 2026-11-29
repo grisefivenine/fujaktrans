@@ -45,37 +45,40 @@ const priceList = [
   {
     title: "Költöztetés 1 fővel",
     note: "Rakodó sofőr, minimum 2 óra fizetendő",
-    price: "12.000 Ft / óra",
+    price: "13.000 Ft / óra",
   },
   {
     title: "Költöztetés 2 fővel",
     note: "Rakodó sofőr + 1 fő rakodó, minimum 2 óra",
-    price: "15.000 Ft / óra",
+    price: "16.000 Ft / óra",
   },
   {
     title: "Költöztetés vidékre 2 fővel",
     note: "Külföldi szállítás esetén egyedi ár",
-    price: "15.000 Ft / óra + 280 Ft / km",
+    price: "16.000 Ft / óra + 300 Ft / km",
   },
   {
     title: "Költöztetés 3 fővel",
     note: "Nagy lakásokhoz, gyors és hatékony megoldás",
-    price: "18.000 Ft / óra",
+    price: "20.000 Ft / óra",
   },
   {
-    title: "Bútor / gépszállítás Nyíregyházán",
+    title: "Bútor / gépszállítás Nyíregyházán belül, 1 cím maximum!",
     note: "Csak szállítás, rakodás nélkül",
-    price: "10.000 Ft fix",
+    price: "15.000 Ft-tól",
   },
   {
     title: "Bútor / gépszállítás 15 km körzetben",
     note: "Rakodással, emeletre is",
-    price: "15.000 Ft-tól",
+    price: "25.000 Ft-tól",
   },
   {
     title: "Lomtalanítás",
     note: "Hulladék leadás plusz költség, telefonos egyeztetés",
     price: "Egyedi árazás",
+  },
+  {
+    title: "A teherautó kiállási díja a költöztetés jellegétől, valamint az igénybe vett teherautók számától függően kerül meghatározásra.",
   },
 ];
 
@@ -94,9 +97,9 @@ export default function ArakPage() {
 
   // FIX 1: number (nem Number!)
   const prices: Record<string, number> = {
-    "1fő": 12000,
-    "2fő": 15000,
-    "3fő": 18000,
+    "1fő": 13000,
+    "2fő": 16000,
+    "3fő": 20000,
     "4fő": 21000,
     teherauto: 10000,
   };
@@ -107,7 +110,7 @@ export default function ArakPage() {
   const base =
   service === "teherauto"
     ? hoursNum * selectedPrice
-    : hoursNum * selectedPrice + (kmNum > 15 ? (kmNum - 15) * 280 : 0);
+    : hoursNum * selectedPrice + (kmNum > 15 ? (kmNum - 15) * 300 : 0);
 
 // emelet felár
 let floorExtra = 0;
@@ -224,7 +227,7 @@ const total = base + floorExtra;
           ⏱ Munkaidő
         </p>
         <p className="mt-1 text-black/70">
-          3 óra × 15.000 Ft = <span className="font-bold text-black">45.000 Ft</span>
+          3 óra × 16.000 Ft = <span className="font-bold text-black">48.000 Ft</span>
         </p>
       </div>
 
@@ -233,7 +236,7 @@ const total = base + floorExtra;
           📦 Távolság
         </p>
         <p className="mt-1 text-black/70">
-          (100 − 15) km × 280 Ft = <span className="font-bold text-black">23.800 Ft</span>
+          (100 − 15) km × 300 Ft = <span className="font-bold text-black">25.500 Ft</span>
         </p>
       </div>
 
@@ -255,7 +258,7 @@ const total = base + floorExtra;
         </p>
 
         <p className="text-4xl md:text-5xl font-black text-[#f54d05]">
-          80.800 Ft
+          85.500 Ft
         </p>
       </div>
 
